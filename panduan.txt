@@ -1,0 +1,59 @@
+Panduan Menjalankan Aplikasi Student Task Tracker
+
+1. Instalasi Project
+
+1.  Buka folder project React cd C:\Users\User\Downloads\Sabina Wardaniah\ukg>.
+
+2.  Jalankan perintah berikut untuk menginstal dependency:
+
+    npm install npm install bootstrap
+
+3.  Pastikan file index.js sudah mengimport Bootstrap:
+
+    import ‘bootstrap/dist/css/bootstrap.min.css’;
+
+4.  Jalankan aplikasi dengan:
+
+    npm start
+
+Aplikasi akan berjalan di: http://localhost:3000 (di saya http://localhost:3001)
+
+2. Fitur Aplikasi
+
+✔ Tambah Tugas
+✔ Pencarian Tugas
+✔ Sorting Berdasarkan Deadline
+✔ Status Tugas (Pending/Complete)
+✔ Dark Mode
+✔ Data Tersimpan di Local Storage (tidak hilang setelah refresh)
+
+3. Cara Menggunakan Aplikasi
+
+A. Menambah Tugas
+
+Isi form: - Task Name - Subject - Deadline
+Klik Add Task, maka tugas akan muncul di daftar.
+
+B. Melihat dan Mencari Tugas
+
+Gunakan kolom Search task untuk mencari berdasarkan nama tugas.
+
+C. Sorting
+
+Gunakan dropdown: - Sort by Deadline (Asc) - Sort by Deadline (Desc)
+
+D. Mengubah Status Tugas
+
+Klik tombol status: - Pending (Kuning) → tugas belum dikerjakan
+- Complete (Hijau) → tugas selesai
+
+Klik kembali untuk toggle bolak-balik.
+
+E. Dark Mode
+
+Klik tombol Dark Mode di pojok kanan atas navbar.
+
+4. Lokasi File Kode
+
+src/ │ App.jsx │ index.js │ └─components/ Header.jsx TaskForm.jsx
+TaskList.jsx SearchSortBar.jsx
